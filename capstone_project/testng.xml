@@ -2,12 +2,10 @@
 
 <suite name="CapstoneSuite">
 
-    <test name="WordPressTest">
-
+    <test name="WordPressCucumberTest">
         <classes>
-            <class name="tests.WordPressTest"/>
+            <class name="runner.TestRunner"/>
         </classes>
-
     </test>
 
 </suite>
